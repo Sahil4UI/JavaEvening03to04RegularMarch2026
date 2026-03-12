@@ -1,0 +1,47 @@
+What is Java?
+IDE(Interactive development Environment)
+Programming
+Program
+
+Java is a programming language
+->programming->program/Application->set of instructions used to perform a particular task
++,-,/,*,%->calculation
+notepad-text editor
+IDE - Application/SoftwaRE->java,c++,c,sql 
+run/execute
+terminal-output
+
+Python,C++,Java 
+Python->AI tools,MAchine Learning
+Data analytics-python ,mysql,excel,powerBI
+Data Science
+Robotics
+
+Software Engineer
+Enterprise App(high security)-Java - Banking Software
+
+VSCODE,netbeans,eclipse
+
+Java -extension - .java
+Compiler - java c filename.java
+compiler - it converts source code to machine code
+
+
+source - .java
+byte code - .class
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
